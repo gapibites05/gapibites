@@ -1,0 +1,302 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gapibites | Cookies Tepung Gaplek</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{box-sizing:border-box}
+body{
+margin:0;
+font-family:Poppins, sans-serif;
+background:#faf8f5;
+color:#333;
+}
+
+header{
+background:linear-gradient(120deg,#7a4b2a,#b07a4b);
+color:white;
+padding:70px 20px;
+text-align:center;
+}
+
+header h1{
+font-size:46px;
+margin:0;
+}
+
+header p{
+margin-top:10px;
+font-size:18px;
+opacity:0.9;
+}
+
+nav{
+background:#4e3321;
+padding:14px;
+text-align:center;
+position:sticky;
+top:0;
+}
+
+nav a{
+color:white;
+margin:0 18px;
+text-decoration:none;
+font-weight:500;
+}
+
+.container{
+max-width:1200px;
+margin:auto;
+padding:60px 20px;
+}
+
+.hero{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:40px;
+align-items:center;
+}
+
+.hero img{
+width:100%;
+border-radius:16px;
+}
+
+.btn{
+background:#e39b3c;
+color:white;
+padding:14px 26px;
+border:none;
+border-radius:10px;
+text-decoration:none;
+font-weight:500;
+display:inline-block;
+margin-top:15px;
+cursor:pointer;
+}
+
+.section-title{
+text-align:center;
+margin-bottom:30px;
+}
+
+.features{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.feature{
+background:white;
+padding:25px;
+border-radius:14px;
+box-shadow:0 6px 18px rgba(0,0,0,0.08);
+}
+
+.products{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:25px;
+}
+
+.card{
+background:white;
+border-radius:16px;
+padding:20px;
+box-shadow:0 8px 25px rgba(0,0,0,0.1);
+text-align:center;
+}
+
+.card img{
+width:100%;
+border-radius:12px;
+margin-bottom:10px;
+}
+
+.loyalty{
+background:#fff2e3;
+padding:35px;
+border-radius:16px;
+margin-top:40px;
+}
+
+.cta{
+text-align:center;
+background:#7a4b2a;
+color:white;
+padding:60px 20px;
+}
+
+footer{
+background:#3c2517;
+color:white;
+text-align:center;
+padding:25px;
+}
+
+@media(max-width:900px){
+.hero{grid-template-columns:1fr}
+header h1{font-size:34px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Gapibites</h1>
+<p>Cookies inovatif dari tepung gaplek lokal</p>
+</header>
+
+<nav>
+<a href="#tentang">Tentang</a>
+<a href="#keunggulan">Keunggulan</a>
+<a href="#produk">Produk</a>
+<a href="#member">Member</a>
+<a href="#pesan">Pesan</a>
+</nav>
+
+<div class="container">
+
+<section class="hero" id="tentang">
+
+<div>
+<h2>Inovasi Cookies dari Singkong Lokal</h2>
+
+<p>
+Gapibites merupakan produk cookies inovatif berbahan dasar tepung gaplek
+yang dibuat sebagai alternatif pengganti tepung terigu. Produk ini
+menghadirkan camilan modern yang lezat sekaligus mendukung pemanfaatan
+pangan lokal Indonesia.
+</p>
+
+<p>
+Melalui inovasi ini, Gapibites membantu meningkatkan nilai ekonomi
+singkong serta memberikan pilihan camilan yang unik dan berkualitas.
+</p>
+
+<a class="btn" href="#produk">Lihat Produk</a>
+
+</div>
+
+<img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e">
+
+</section>
+
+</div>
+
+
+<div class="container" id="keunggulan">
+
+<div class="section-title">
+<h2>Keunggulan Gapibites</h2>
+<p>Mengapa memilih cookies kami?</p>
+</div>
+
+<div class="features">
+
+<div class="feature">
+<h3>Bahan Lokal</h3>
+<p>Menggunakan tepung gaplek dari singkong lokal sehingga membantu meningkatkan nilai ekonomi petani.</p>
+</div>
+
+<div class="feature">
+<h3>Inovasi Produk</h3>
+<p>Cookies modern yang memadukan pangan tradisional dengan camilan kekinian.</p>
+</div>
+
+<div class="feature">
+<h3>Rasa Lezat</h3>
+<p>Dibuat dengan bahan berkualitas sehingga menghasilkan tekstur renyah dan rasa yang nikmat.</p>
+</div>
+
+</div>
+
+</div>
+
+
+<div class="container" id="produk">
+
+<div class="section-title">
+<h2>Produk Gapibites</h2>
+<p>Pilihan rasa favorit pelanggan</p>
+</div>
+
+<div class="products">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35">
+<h3>Gapibites Classic</h3>
+<p>Cookies gaplek dengan rasa original yang renyah.</p>
+<button class="btn" onclick="order('Gapibites Classic')">Pesan</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c">
+<h3>Gapibites Cokelat</h3>
+<p>Cookies gaplek dengan cokelat yang manis dan lezat.</p>
+<button class="btn" onclick="order('Gapibites Cokelat')">Pesan</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1590080874088-eec64895b423">
+<h3>Gapibites Kacang</h3>
+<p>Cookies gaplek dengan tambahan kacang panggang gurih.</p>
+<button class="btn" onclick="order('Gapibites Kacang')">Pesan</button>
+</div>
+
+</div>
+
+</div>
+
+
+<div class="container">
+
+<section class="loyalty" id="member">
+
+<h2>Program Member Gapibites</h2>
+
+<p>
+Setiap pembelian cookies Gapibites akan mendapatkan satu cap stempel.
+Jika pelanggan telah mengumpulkan sepuluh cap stempel,
+pelanggan berhak mendapatkan satu kotak cookies Gapibites secara gratis.
+</p>
+
+</section>
+
+</div>
+
+
+<section class="cta" id="pesan">
+
+<h2>Pesan Cookies Gapibites Sekarang</h2>
+<p>Hubungi kami melalui WhatsApp untuk pemesanan.</p>
+
+<button class="btn" onclick="order('Cookies Gapibites')">
+Pesan via WhatsApp
+</button>
+
+</section>
+
+
+<footer>
+<p>© 2026 Gapibites</p>
+<p>Cookies inovatif dari tepung gaplek</p>
+</footer>
+
+
+<script>
+function order(product){
+let message = "Halo Gapibites, saya ingin memesan " + product
+let url = "https://wa.me/6285742782346?text=" + encodeURIComponent(message)
+window.open(url,'_blank')
+}
+</script>
+
+</body>
+</html>
